@@ -1,0 +1,173 @@
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+body{
+    font-family:"Segoe UI","Yu Gothic UI",sans-serif;
+    background:#eef2f7;
+    color:#1e293b;
+}
+
+.header{
+    background:linear-gradient(135deg,#2563eb,#1d4ed8);
+    color:white;
+    padding:25px;
+    box-shadow:0 4px 15px rgba(0,0,0,.15);
+}
+
+.header h1{
+    font-size:28px;
+}
+
+.header p{
+    margin-top:5px;
+    opacity:.85;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    padding:20px;
+}
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:15px;
+    margin-bottom:20px;
+}
+
+.stat{
+    background:white;
+    border-radius:16px;
+    padding:20px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.stat-title{
+    color:#64748b;
+    margin-bottom:10px;
+}
+
+.stat-value{
+    font-size:30px;
+    font-weight:bold;
+    color:#2563eb;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    padding:20px;
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+}
+
+.card h2{
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+textarea{
+    width:100%;
+    height:250px;
+    resize:vertical;
+    border:1px solid #dbeafe;
+    border-radius:12px;
+    padding:12px;
+    font-size:15px;
+}
+
+textarea:focus{
+    outline:none;
+    border-color:#2563eb;
+    box-shadow:0 0 0 4px rgba(37,99,235,.15);
+}
+
+.menu{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.menu a{
+    text-decoration:none;
+    background:#f1f5f9;
+    padding:12px;
+    border-radius:10px;
+    color:#1e293b;
+}
+
+.menu a:hover{
+    background:#dbeafe;
+}
+
+.back{
+    display:inline-block;
+    margin: 0px;
+    text-decoration:none;
+    color:rgb(255, 255, 255);
+    background:#c50000;
+    padding:5px 10px;
+    border-radius:10px;
+    font-size:18px;
+}
+.back:hover{
+    background:#000000;
+}
+
+
+button{
+    border:none;
+    padding:10px 15px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.primary{
+    background:#2563eb;
+    color:white;
+}
+
+.secondary{
+    background:#dc2626;
+    color:white;
+}
+
+.actions{
+    margin-top:10px;
+    display:flex;
+    gap:10px;
+}
+
+pre{
+    background:#0f172a;
+    color:white;
+    padding:20px;
+    border-radius:10px;
+    min-height:400px;
+    overflow:auto;
+}
+.toast{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#10b981;
+    color:white;
+    padding:12px 20px;
+    border-radius:10px;
+    opacity:0;
+    transition:.3s;
+}
+
+.toast.show{
+    opacity:1;
+}
