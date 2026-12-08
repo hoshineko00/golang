@@ -2,119 +2,53 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>重量チェッカー落下数</title>
-
-<link rel="stylesheet" href="../Statics/style.css">
-
+<title>工場サポートシステム</title>
+<link rel="stylesheet" href="/statics/style.css">
 </head>
 <body>
 
 <div class="header">
-
-    <a class="back" href="../index.html">
-        ← 戻る
-    </a>
-
-    <h1>重量チェッカー落下数</h1>
-    <p>NG重量レポート自動作成ツール</p>
-
+    <h1>テキスト作成ツール</h1>
+    <p>Tool of Text Creator</p>
 </div>
 
 <div class="container">
 
-    <div class="stats">
-
-        <div class="stat">
-            <div class="stat-title">
-                トーカン
-            </div>
-
-            <div class="stat-value" id="tokanTotal">
-                0
-            </div>
-        </div>
-
-        <div class="stat">
-            <div class="stat-title">
-                トート
-            </div>
-
-            <div class="stat-value" id="totoTotal">
-                0
-            </div>
-        </div>
-
-        <div class="stat">
-            <div class="stat-title">
-                総計
-            </div>
-
-            <div class="stat-value" id="grandTotal">
-                0
-            </div>
-        </div>
-
-    </div>
-
     <div class="grid">
 
-        <div>
+        <div class="card">
+            <h2>🔧 ツール一覧</h2>
 
-            <div class="card">
-
-                <h2>トーカン</h2>
-
-                 <textarea id="tokan" placeholder="重量（kg） 個数&#10;&#10;例）&#10;12.6 5&#10;12.1 2"></textarea>
-
+            <div class="menu">
+                <a href="/tool">
+                    重量チェッカー落下数
+                </a>
             </div>
-
-            <br>
-
-            <div class="card">
-
-                <h2>トート</h2>
-
-                <textarea id="toto" placeholder="重量（kg） 個数&#10;&#10;例）&#10;12.6 5&#10;12.1 2"></textarea>
-
-                <div class="actions">
-                    <button
-                        class="primary"
-                        onclick="copyResult()">
-                        コピー
-                    </button>
-
-                    <button
-                        class="secondary"
-                        onclick="clearAll()">
-                        クリア
-                    </button>
-
-                </div>
-
-            </div>
-
         </div>
 
-        <div class="card result">
+        <div class="card">
+            <h2>⚠ 問題一覧　（準備中）</h2>
 
-            <h2>プレビュー</h2>
+            <div class="menu">
+                <a href="/manuals/dummy.html">問題001</a>
+                <a href="/manuals/dummy.html">問題002</a>
+                <a href="/manuals/dummy.html">問題003</a>
+            </div>
+        </div>
 
-            <pre id="hasil"></pre>
+        <div class="card">
+            <h2>📖 マニュアル一覧　（準備中）</h2>
 
+            <div class="menu">
+                <a href="/manuals/dummy.html">Cognex</a>
+                <a href="/manuals/dummy.html">Keyence</a>
+                <a href="/manuals/dummy.html">ラベラー</a>
+            </div>
         </div>
 
     </div>
 
 </div>
-
-<div id="toast" class="toast">
-    コピーしました
-</div>
-
-<script src="../Statics/js/common.js"></script>
-<script src="../Statics/js/weight-checker.js"></script>
 
 </body>
 </html>
