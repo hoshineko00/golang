@@ -124,6 +124,21 @@ textarea:focus{
     background:#000000;
 }
 
+.review{
+    display:inline-block;
+    margin: 0px;
+    text-decoration:none;
+    color:rgb(255, 255, 255);
+    background:#000000;
+    padding:5px 10px;
+    border-radius:10px;
+    font-size:18px;
+}
+
+.review:hover{
+    background:#1e40af;
+}
+
 
 button{
     border:none;
@@ -133,13 +148,33 @@ button{
 }
 
 .primary{
-    background:#2563eb;
-    color:white;
+    display:inline-block;
+    margin: 0px;
+    text-decoration:none;
+    color:rgb(255, 255, 255);
+    background:#000000;
+    padding:5px 10px;
+    border-radius:10px;
+    font-size:18px;
+}
+
+.primary:hover{
+    background:#1e40af;
 }
 
 .secondary{
-    background:#dc2626;
-    color:white;
+    display:inline-block;
+    margin: 0px;
+    text-decoration:none;
+    color:rgb(255, 255, 255);
+    background:#ff0101;
+    padding:5px 10px;
+    border-radius:10px;
+    font-size:18px;
+}
+
+.secondary:hover{
+    background:#000000;
 }
 
 .actions{

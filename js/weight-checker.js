@@ -219,6 +219,31 @@ function copyResult(){
     showToast("コピーしました");
 }
 
+async function copyAndSave(){
+
+    const hasil =
+        document.getElementById("hasil").textContent;
+
+    if(!hasil.trim()){
+        showToast("データなし");
+        return;
+    }
+
+    await navigator.clipboard.writeText(hasil);
+
+    await fetch("/save",{
+        method:"POST",
+        headers:{
+            "Content-Type":
+            "application/x-www-form-urlencoded"
+        },
+        body:
+        "hasil="+encodeURIComponent(hasil)
+    });
+
+    showToast("コピー＆保存しました");
+}
+
 function clearAll(){
 
     document.getElementById("tokan").value="";
@@ -230,6 +255,56 @@ function clearAll(){
     generate();
 
 }
+
+async function hapusData(id){
+
+    if(
+        !confirm(
+            "履歴を削除します。よろしいですか？"
+        )
+    ){
+        return;
+    }
+
+    const response = await fetch(
+        "/delete",
+        {
+            method: "POST",
+            headers: {
+                "Content-Type":
+                "application/x-www-form-urlencoded"
+            },
+            body: "id=" + encodeURIComponent(id)
+        }
+    );
+
+    if(response.ok){
+        location.reload();
+    }else{
+        alert("削除失敗");
+    }
+
+}
+
+function togglePreview(id){
+
+    const preview =
+        document.getElementById(
+            "preview-" + id
+        );
+
+    if(preview.style.display === "none"){
+
+        preview.style.display = "block";
+
+    }else{
+
+        preview.style.display = "none";
+
+    }
+
+}
+
 
 document.addEventListener(
     "DOMContentLoaded",

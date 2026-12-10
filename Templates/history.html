@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <a class="back" href="/tool">
+        ← 戻る
+    </a>
+    <title>履歴</title>
+    <link rel="stylesheet" href="/statics/style.css">
+</head>
+<body>
+
+<h1>履歴</h1>
+
+{{range .}}
+
+<div class="card">
+
+    <b>ID:</b> {{.ID}}
+    <br>
+    <b>日時:</b> {{.Tanggal}}
+
+    <br><br>
+
+    <button class="primary" onclick="togglePreview({{.ID}})">
+        👁 Preview
+    </button>
+
+    <button class="back" onclick="hapusData({{.ID}})">
+        🗑 削除
+    </button>
+
+    <div
+        id="preview-{{.ID}}"
+        style="display:none;margin-top:10px;"
+    >
+        <pre>{{.Hasil}}</pre>
+    </div>
+
+</div>
+
+{{end}}
+
+
+
+<script src="/js/common.js"></script>
+<script src="/js/weight-checker.js"></script>
+
+</body>
+</html>

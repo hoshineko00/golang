@@ -16,6 +16,9 @@
     <a class="back" href="/">
         ← 戻る
     </a>
+    <a class="back" href="/history">
+    📖 履歴
+    </a>
 
     <h1>重量チェッカー落下数</h1>
     <p>NG重量レポート自動作成ツール</p>
@@ -79,17 +82,20 @@
                 <textarea id="toto" placeholder="重量（kg） 個数&#10;&#10;例）&#10;12.6 5&#10;12.1 2"></textarea>
 
                 <div class="actions">
-                    <button
-                        class="primary"
-                        onclick="copyResult()">
-                        コピー
-                    </button>
 
-                    <button
-                        class="secondary"
-                        onclick="clearAll()">
-                        クリア
-                    </button>
+    <button
+        class="primary"
+        onclick="copyAndSave()">
+        コピー＆保存
+    </button>
+
+    <button
+        class="secondary"
+        onclick="clearAll()">
+        クリア
+    </button>
+
+</div>
 
                 </div>
 
